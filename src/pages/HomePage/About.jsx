@@ -23,8 +23,7 @@ function About() {
         squadron, I've become an expert at effective and efficient work
         management in high-stress environments.
         <br />
-        <br />I am and will continue to be eager for my next step on my path to
-        becoming an experienced developer!
+        <br />I bring adaptability, accountability, and a strong work ethic to any team I join and any project I contribute to.
       </p>
       <ul className="mt-4 text-lg list-disc list-inside">
         <li>Accountable</li>
